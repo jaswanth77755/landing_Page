@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - MyBrand</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #1f2937;
+      color: #f9fafb;
+      line-height: 1.6;
+    }
+    header {
+      background: #111827;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h2 {
+      color: #6366f1;
+    }
+    nav a {
+      color: #f9fafb;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #6366f1;
+    }
+    .about-section {
+      padding: 3rem 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .about-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+    .about-section p {
+      color: #d1d5db;
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+    }
+    .team {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .member {
+      background: #111827;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .member h3 {
+      color: #6366f1;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      background: #111827;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>BluPeak Studio</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <h1>About BluPeak Studio</h1>
+    <p><strong>BluPeak Studio</strong> is a team of digital creatives, developers, and problem-solvers. We specialize in building fast, responsive, and visually engaging websites for modern businesses.</p>
+
+    <h2>Our Mission</h2>
+    <p>To empower businesses through innovative digital experiences that drive engagement, efficiency, and growth.</p>
+
+    <h2>Our Vision</h2>
+    <p>To become a trusted global leader in web design and development, helping brands thrive in the digital era.</p>
+
+    <h2>Our Team</h2>
+    <div class="team">
+      <div class="member">
+        <h3>Ram Nandan</h3>
+        <p>Founder & Lead Developer</p>
+      </div>
+      <div class="member">
+        <h3>Deva Kuntla</h3>
+        <p>UX/UI Designer</p>
+      </div>
+      <div class="member">
+        <h3>Arjun Dev</h3>
+        <p>Full Stack Engineer</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 BluPeak Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services - MyBrand</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #1f2937;
+      color: #f9fafb;
+      line-height: 1.6;
+    }
+    header {
+      background: #111827;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h2 {
+      color: #6366f1;
+    }
+    nav a {
+      color: #f9fafb;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #6366f1;
+    }
+    .services-section {
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .services-section h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .service-card {
+      background: #111827;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .service-card h3 {
+      color: #6366f1;
+      margin-bottom: 0.5rem;
+    }
+    .service-card p {
+      color: #d1d5db;
+      font-size: 1rem;
+    }
+    .service-card span {
+      font-size: 2rem;
+      display: block;
+      margin-bottom: 0.8rem;
+    }
+    footer {
+      background: #111827;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>BluPeak Studio</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="services-section">
+    <h1>Our Services</h1>
+    <div class="services">
+      <div class="service-card">
+        <span>🖥️</span>
+        <h3>Website Design</h3>
+        <p>Beautiful, responsive designs that reflect your brand and engage users.</p>
+      </div>
+      <div class="service-card">
+        <span>📱</span>
+        <h3>Mobile App Development</h3>
+        <p>Native and cross-platform mobile apps tailored for performance and usability.</p>
+      </div>
+      <div class="service-card">
+        <span>🚀</span>
+        <h3>SEO Optimization</h3>
+        <p>Boost your online visibility and rank higher in search engine results.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 BluPeak Studio. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

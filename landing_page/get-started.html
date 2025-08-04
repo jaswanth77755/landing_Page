@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Get Started - MyBrand</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #1f2937;
+      color: #f9fafb;
+      line-height: 1.6;
+    }
+    header {
+      background: #111827;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h2 {
+      color: #6366f1;
+    }
+    nav a {
+      color: #f9fafb;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      color: #6366f1;
+    }
+    .get-started {
+      padding: 3rem 2rem;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+    .get-started h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .get-started p {
+      font-size: 1.1rem;
+      color: #d1d5db;
+      margin-bottom: 2rem;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 3rem;
+    }
+    .step {
+      background: #111827;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .step h3 {
+      color: #6366f1;
+      margin-bottom: 0.5rem;
+    }
+    .step p {
+      color: #d1d5db;
+      font-size: 1rem;
+    }
+    .cta-button {
+      background: #6366f1;
+      color: white;
+      border: none;
+      padding: 0.9rem 1.8rem;
+      border-radius: 6px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .cta-button:hover {
+      background: #4f46e5;
+    }
+    footer {
+      background: #111827;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>MyBrand</h2>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="get-started">
+    <h1>Get Started with MyBrand</h1>
+    <p>We're excited to have you on board! Here's how to begin your journey with us:</p>
+
+    <div class="steps">
+      <div class="step">
+        <h3>Step 1: Fill Out Our Form</h3>
+        <p>Let us know your project goals, timelines, and any design ideas you have.</p>
+      </div>
+      <div class="step">
+        <h3>Step 2: Free Consultation</h3>
+        <p>We'll contact you to discuss your needs and propose tailored solutions.</p>
+      </div>
+      <div class="step">
+        <h3>Step 3: Launch Together</h3>
+        <p>Once you're ready, we'll start designing and building your project right away!</p>
+      </div>
+    </div>
+
+    <button class="cta-button" onclick="location.href='contact.html'">Contact Us Now</button>
+  </section>
+
+  <footer>
+    <p>© 2025 MyBrand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
